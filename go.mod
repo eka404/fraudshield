@@ -1,3 +1,3 @@
-module github.com/YOUR_USERNAME/fraudshield
+module github.com/eka404/fraudshield
 
 go 1.27.5
